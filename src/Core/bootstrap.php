@@ -20,6 +20,8 @@ require_once __DIR__ . '/Csrf.php';
 require_once __DIR__ . '/Flash.php';
 require_once __DIR__ . '/I18n.php';
 require_once __DIR__ . '/Validator.php';
+require_once dirname(__DIR__) . '/Models/EquipoModel.php';
+require_once dirname(__DIR__) . '/Models/ServicioModel.php';
 
 I18n::init();
 
@@ -37,6 +39,16 @@ function e(mixed $value): string
 function t(string $key, array $params = []): string
 {
     return I18n::t($key, $params);
+}
+
+/**
+ * Traduce valores ENUM de MySQL (tipo, estado, servicio) segun el idioma activo.
+ */
+function tEnum(string $group, string $value): string
+{
+    $key = 'enum_' . $group . '_' . $value;
+    $translated = I18n::t($key);
+    return $translated === $key ? $value : $translated;
 }
 
 /**
