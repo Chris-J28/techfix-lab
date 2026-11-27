@@ -1,0 +1,97 @@
+/* Identidad visual TechFix Lab - Paleta Clara y Oscura */
+:root,
+[data-bs-theme="light"] {
+    --tf-bg: #f1f5f9;
+    --tf-surface: #ffffff;
+    --tf-accent: #0284c7;
+    --tf-accent-soft: rgba(2, 132, 199, 0.12);
+    --tf-border: #e2e8f0;
+    --bs-primary: #0284c7;
+    --bs-primary-rgb: 2, 132, 199;
+}
+
+[data-bs-theme="dark"] {
+    --tf-bg: #0f172a;
+    --tf-surface: #1e293b;
+    --tf-accent: #38bdf8;
+    --tf-accent-soft: rgba(56, 189, 248, 0.16);
+    --tf-border: #334155;
+    --bs-body-bg: #0f172a;
+    --bs-tertiary-bg: #1e293b;
+    --bs-primary: #38bdf8;
+    --bs-primary-rgb: 56, 189, 248;
+}
+
+body {
+    background-color: var(--tf-bg);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.techfix-navbar,
+.techfix-footer {
+    background-color: var(--tf-surface);
+    border-bottom: 1px solid var(--tf-border);
+}
+
+.brand-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--tf-accent-soft);
+    color: var(--tf-accent);
+    font-size: 1.1rem;
+}
+
+.tf-card {
+    background-color: var(--tf-surface);
+    border: 1px solid var(--tf-border);
+    border-radius: 12px;
+}
+
+.kpi-card {
+    border-left: 4px solid var(--tf-accent);
+}
+
+.kpi-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tf-accent-soft);
+    color: var(--tf-accent);
+    font-size: 1.25rem;
+}
+
+.table thead th {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.code-pill {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.82rem;
+    padding: 0.2rem 0.45rem;
+    border-radius: 6px;
+    background: var(--tf-accent-soft);
+    color: var(--tf-accent);
+    font-weight: 600;
+}
+
+.sql-badge {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.78rem;
+    background: var(--tf-accent-soft);
+    color: var(--tf-accent);
+    border: 1px solid var(--tf-border);
+}
